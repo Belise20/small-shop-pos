@@ -1,0 +1,7 @@
+echo "# small-shop-pos" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Belise20/small-shop-pos.git
+git push -u origin main
